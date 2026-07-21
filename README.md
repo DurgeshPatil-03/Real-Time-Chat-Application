@@ -11,13 +11,20 @@ The application allows users to create chat rooms, communicate instantly in real
 > Add screenshots here after deployment.
 
 ### Home Page
-![Home Screenshot](screenshots/home.png)
+![Home Screenshot]([screenshots/home.png](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home.png))
 
 ### Chat Room
-![Chat Screenshot](screenshots/chat.png)
+![Chat Screenshot]([screenshots/chat.png](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom.png))
 
 ### Dashboard
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Dashboard Screenshot]([screenshots/dashboard.png](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard.png))
+
+### Darkmode
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home-Darkmode.png)
+
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard-Darkmode.png)
+
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom-Darkmode.png)
 
 ---
 
