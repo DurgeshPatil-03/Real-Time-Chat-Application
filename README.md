@@ -347,11 +347,6 @@ Dashboard provides
 
 # 📸 Screenshots
 
-Add screenshots after deployment.
-
-
-screenshots/
-
 ### Home Page
 ![Home Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home.png)
 
@@ -424,7 +419,7 @@ This project helped in understanding
 
 Full Stack Python/Django Developer
 
-📧 Email: your-email@example.com
+📧 Email: d.kshewal@gmail.com
 
 🔗 LinkedIn:
 https://www.linkedin.com/in/durgesh-shewale
