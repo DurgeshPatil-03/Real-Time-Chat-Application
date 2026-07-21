@@ -20,10 +20,14 @@ The application allows users to create chat rooms, communicate instantly in real
 ![Dashboard Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard.png)
 
 ### Darkmode
+
+### Home Page
 ![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home-Darkmode.png)
 
+### Dashboard
 ![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard-Darkmode.png)
 
+### Chat Room
 ![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom-Darkmode.png)
 
 ---
