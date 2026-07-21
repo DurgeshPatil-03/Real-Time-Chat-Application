@@ -349,22 +349,26 @@ Dashboard provides
 
 Add screenshots after deployment.
 
-```
+
 screenshots/
 
-home.png
+### Home Page
+![Home Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home.png)
 
-login.png
+### Login Page
+![Login Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/dea1ddf4af2479e57f68977a8878d5abe9e76579/screenshots/Login.png)
 
-register.png
+### Register Page
+![Register Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/dea1ddf4af2479e57f68977a8878d5abe9e76579/screenshots/Register.png)
 
-dashboard.png
+### Dashboard Page
+![Dashboard Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/dea1ddf4af2479e57f68977a8878d5abe9e76579/screenshots/Dashboard.png)
 
-chatroom.png
+### Chatroom Page
+![Chatroom Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/dea1ddf4af2479e57f68977a8878d5abe9e76579/screenshots/Chatroom.png)
 
-profile.png
-
-darkmode.png
+### Profile Page
+![Profile Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/dea1ddf4af2479e57f68977a8878d5abe9e76579/screenshots/Profilepage.png)
 
 ### Darkmode
 
@@ -376,8 +380,6 @@ darkmode.png
 
 ### Chat Room
 ![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom-Darkmode.png)
-
-```
 
 ---
 
