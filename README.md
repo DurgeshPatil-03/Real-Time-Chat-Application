@@ -19,17 +19,6 @@ The application allows users to create chat rooms, communicate instantly in real
 ### Dashboard
 ![Dashboard Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard.png)
 
-### Darkmode
-
-### Home Page
-![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home-Darkmode.png)
-
-### Dashboard
-![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard-Darkmode.png)
-
-### Chat Room
-![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom-Darkmode.png)
-
 ---
 
 # 🚀 Features
@@ -224,10 +213,13 @@ Dashboard includes
 chatproject/
 │
 ├── chat/
-│   ├── migrations/
-│   ├── templates/
-│   ├── static/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
 │   ├── consumers.py
+|   ├── create_profiles.py
+|   ├── signals.py
+|   ├── tests.py
 │   ├── models.py
 │   ├── views.py
 │   ├── forms.py
@@ -238,10 +230,15 @@ chatproject/
 │   ├── settings.py
 │   ├── urls.py
 │   ├── asgi.py
+|   ├── __init__.py
+|   ├── wsgi.py
 │
 ├── media/
 ├── static/
 ├── templates/
+├── screenshots/
+├── README.md
+├── .gitignore
 ├── manage.py
 └── requirements.txt
 ```
@@ -253,7 +250,7 @@ chatproject/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/realtime-chat-app.git
+https://github.com/DurgeshPatil-03/Real-Time-Chat-Application
 ```
 
 ---
@@ -368,6 +365,18 @@ chatroom.png
 profile.png
 
 darkmode.png
+
+### Darkmode
+
+### Home Page
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Home-Darkmode.png)
+
+### Dashboard
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Dashboard-Darkmode.png)
+
+### Chat Room
+![Darkmode Screenshot](https://github.com/DurgeshPatil-03/Real-Time-Chat-Application/blob/88df3ef350b3fcec9dd2a042427f53a4fc479196/screenshots/Chatroom-Darkmode.png)
+
 ```
 
 ---
@@ -416,10 +425,10 @@ Full Stack Python/Django Developer
 📧 Email: your-email@example.com
 
 🔗 LinkedIn:
-https://linkedin.com/in/your-linkedin
+https://www.linkedin.com/in/durgesh-shewale
 
 💻 GitHub:
-https://github.com/your-github
+https://github.com/DurgeshPatil-03
 
 ---
 
